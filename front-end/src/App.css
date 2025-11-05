@@ -1,0 +1,127 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #64bcc2, #ffffff);
+  color: #1b3a4b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 50px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Heading */
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #005f66; /* teal blue */
+}
+
+/* Input + Button */
+.input-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.input-box input {
+  padding: 12px 16px;
+  width: 300px;
+  border: 1px solid #a7c7ce;
+  outline: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #ffffff;
+  color: #003049;
+  transition: all 0.3s ease;
+}
+
+.input-box input:focus {
+  border: 1px solid #0f5c6e;
+  box-shadow: 0 0 6px rgba(0, 123, 131, 0.3);
+}
+
+/* Button */
+.input-box button {
+  background-color: #0f5c6e; /* teal button */
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.input-box button:hover {
+  background-color: #005f66; /* darker teal on hover */
+}
+
+/* Error message */
+.error {
+  color: #d9534f;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+/* Roadmap box */
+.roadmap-box {
+  background-color: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 650px;
+  box-shadow: 0 6px 15px rgba(0, 91, 100, 0.12); /* soft teal shadow */
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Section heading */
+.roadmap-box h3 {
+  color: #0f5c6e;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Steps area */
+.roadmap-steps {
+  background: #eaf7f8; /* light teal background */
+  border-left: 5px solid #005f66;
+  padding: 18px 30px 18px 25px; /* more space between bullets and border */
+  border-radius: 8px;
+  line-height: 1.8;
+  font-size: 1rem;
+  color: #1b3a4b;
+  white-space: pre-line;
+}
+
+/* Bullet list styling */
+.roadmap-steps ul {
+  list-style-type: disc;
+  margin: 0;
+  padding-left: 25px; /* space before bullets */
+}
+
+.roadmap-steps li {
+  margin-bottom: 8px;
+  color: #004f58;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* teal bullets to match the theme */
+.roadmap-steps li::marker {
+  color: #0f5c6e;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
